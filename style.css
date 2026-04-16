@@ -1,0 +1,171 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Saira+Stencil:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #5370d8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+     font-family: "Saira Stencil", sans-serif;
+    
+}
+
+input{
+
+    background-color: aliceblue;
+    color: black;
+    width: 300px;
+    height: 80px;
+    padding: 5px;
+    font-size: 25px;
+    font-weight: 300;
+    border-radius: 10%;
+    border: none;
+    margin-top: 50px;
+    outline: none;
+}
+
+ button{
+
+    background-color: rgb(20, 85, 142);
+    color: white;
+    width: 90px;
+    padding: 25px;
+    border-radius: 10%;
+    margin-left: 5px;
+    font-size: 20px;
+
+
+}
+
+button:hover{
+    box-shadow: 5px 5px 5px 5px black;
+}
+
+::placeholder{
+    border: none;
+    color: black;
+}
+
+.weather{
+
+    width: 700px;
+    height: 700px;
+   
+}
+
+.input-box{
+     display: flex;
+    justify-content: center;
+    align-items: baseline;
+}
+
+.output_box{
+    display: flex;
+    gap: 60px;
+    /* margin-top: 50px; */
+      border-radius: 10%;
+      margin-left: 100px;
+}
+
+.output{
+     
+    margin-top: 50px;
+    font-size: 80px;
+    color: aliceblue;
+    border-radius: 10%;
+
+}
+
+.city{
+     font-size: 80px;
+    color: #ffcc02;
+    text-align: start;
+    width: 500px;
+}
+
+.region{
+     
+    display: flex;
+    flex-direction: column;
+}
+.country{
+     font-size: 80px;
+    color: #e62727;
+    width: 500px;
+    text-align: start;
+
+}
+
+h1{
+    color: antiquewhite;
+    text-align: center;
+    text-shadow: 05 05 05 05 black;
+}
+
+/* .images{
+    width: 500px;
+    height: 500px;
+} */
+
+ .img {
+    width: 500px;  
+    height: 200px;
+     margin-bottom: 300px;
+     background-position: top; 
+     margin-left: 100px;
+
+ 
+}
+
+.hot{
+
+    background-image:url(./static/day.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 500px;
+    height: 200px;
+    border: solid 5px rgb(150, 69, 69);
+    background-color: aliceblue;
+    padding-bottom: 500px;
+    margin-left: 200px;
+    border-radius: 10%;
+}
+
+
+.cold{
+
+    background-image:url(./animated/snowy-6.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 500px;
+    height: 200px;
+    border: solid 5px rgb(150, 69, 69);
+    background-color: aliceblue;
+    padding-bottom: 500px;
+    margin-left: 200px;
+    border-radius: 10%;
+
+}
+
+.mid{
+
+    background-image:url(./animated/weather.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 500px;
+    height: 200px;
+    border: solid 5px  rgb(150, 69, 69) ;
+    background-color: aliceblue;
+    padding-bottom: 500px;
+    margin-left: 200px;
+    border-radius: 10%;
+}
